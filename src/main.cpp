@@ -51,7 +51,6 @@ void InitializeLog()
 
 extern "C" DLLEXPORT bool F4SEAPI F4SEPlugin_Load(const F4SE::LoadInterface* a_f4se)
 {
-    REX::W32::Sleep(10000);
     InitializeLog();
 
     F4SE::Init(a_f4se);
